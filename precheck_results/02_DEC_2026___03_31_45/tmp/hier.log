@@ -1,0 +1,11 @@
+BEGIN: Wed Dec  2 03:35:44 2026
+Creating /tmp/tmp3llu1czx/repo/precheck_results/02_DEC_2026___03_31_45/tmp/verilog.cells from the following files...
+	/tmp/tmp3llu1czx/repo/verilog/gl/dw_vccd1_connection.v
+	/tmp/tmp3llu1czx/repo/verilog/gl/dw_vssd1_connection.v
+	/tmp/tmp3llu1czx/repo/verilog/gl/user_proj_counter.v
+	/tmp/tmp3llu1czx/repo/verilog/gl/double_wide_openframe_project_wrapper.v
+[INFO] Changing from /tmp/tmp3llu1czx/repo/gds/double_wide_openframe_project_wrapper.gds
+	to /tmp/tmp3llu1czx/repo/precheck_results/02_DEC_2026___03_31_45/tmp/layout.txt
+Hierarchy check for double_wide_openframe_project_wrapper failed. See /tmp/tmp3llu1czx/repo/precheck_results/02_DEC_2026___03_31_45/tmp/hier.csv
+END: Wed Dec  2 03:35:47 2026
+Runtime: 0:00:03 (hh:mm:ss)
