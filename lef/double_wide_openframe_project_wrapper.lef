@@ -10317,7 +10317,7 @@ MACRO double_wide_openframe_project_wrapper
   END vssio
   OBS
       LAYER nwell ;
-        RECT 155.330 510.795 344.310 4487.605 ;
+        RECT 155.330 510.760 344.310 4487.605 ;
       LAYER li1 ;
         RECT 155.520 510.795 344.120 4487.605 ;
       LAYER met1 ;

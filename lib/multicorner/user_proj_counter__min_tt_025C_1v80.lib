@@ -38,7 +38,7 @@ library (user_proj_counter) {
   }
 
   cell ("user_proj_counter") {
-    area : 87283.500 
+    area : 12046.608 
     is_macro_cell : true;
     pin("clk") {
       direction : input;

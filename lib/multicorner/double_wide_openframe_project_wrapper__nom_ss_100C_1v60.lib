@@ -171,7 +171,7 @@ library (double_wide_openframe_project_wrapper) {
   }
 
   cell ("double_wide_openframe_project_wrapper") {
-    area : 87283.500 
+    area : 12046.608 
     is_macro_cell : true;
     pin("por_l") {
       direction : input;

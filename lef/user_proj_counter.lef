@@ -181,7 +181,7 @@ MACRO user_proj_counter
   END vssd1
   OBS
       LAYER nwell ;
-        RECT 5.330 10.795 194.310 3987.605 ;
+        RECT 5.330 10.760 194.310 3987.605 ;
       LAYER li1 ;
         RECT 5.520 10.795 194.120 3987.605 ;
       LAYER met1 ;

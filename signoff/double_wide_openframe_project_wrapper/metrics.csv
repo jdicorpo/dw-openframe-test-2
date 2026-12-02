@@ -7,8 +7,8 @@ design__max_fanout_violation__count__corner:nom_tt_025C_1v80,0
 design__max_cap_violation__count__corner:nom_tt_025C_1v80,0
 power__internal__total,0.000043551157432375476
 power__switching__total,0.000045342647354118526
-power__leakage__total,5.1973369608049325E-8
-power__total,0.00008894578058971092
+power__leakage__total,1.2906098412202027E-8
+power__total,0.00008890671597328037
 clock__skew__worst_hold__corner:nom_tt_025C_1v80,-0.5342089144472105
 clock__skew__worst_setup__corner:nom_tt_025C_1v80,0.3072095165211738
 timing__hold__ws__corner:nom_tt_025C_1v80,0.8104079303676981
