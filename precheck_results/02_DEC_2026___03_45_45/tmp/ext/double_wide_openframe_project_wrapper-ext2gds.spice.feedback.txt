@@ -1,0 +1,136 @@
+box 68627 897347 68745 897457
+feedback add "device missing 1 terminal;
+ connecting remainder to node VGND" pale
+box 68627 897007 68745 897181
+feedback add "device missing 1 terminal;
+ connecting remainder to node VPWR" pale
+box 67339 897347 68285 897457
+feedback add "device missing 1 terminal;
+ connecting remainder to node VGND" pale
+box 67339 897007 68285 897181
+feedback add "device missing 1 terminal;
+ connecting remainder to node VPWR" pale
+box 68075 896463 68469 896573
+feedback add "device missing 1 terminal;
+ connecting remainder to node VGND" pale
+box 68075 896739 68469 896913
+feedback add "device missing 1 terminal;
+ connecting remainder to node VPWR" pale
+box 35875 896259 36085 896369
+feedback add "device missing 1 terminal;
+ connecting remainder to node VGND" pale
+box 35875 895919 36085 896093
+feedback add "device missing 1 terminal;
+ connecting remainder to node VPWR" pale
+box 32931 871439 33509 871549
+feedback add "device missing 1 terminal;
+ connecting remainder to node VGND" pale
+box 32931 871715 33509 871889
+feedback add "device missing 1 terminal;
+ connecting remainder to node VPWR" pale
+box 31407 513599 31533 513617
+feedback add "Could not determine device boundary" pale
+box 1308383 -401 1308385 -399
+feedback add "Label \"vdda\" attached to more than one unconnected node: m3_1308384_n400#" pale
+box 1298405 -401 1298407 -399
+feedback add "Label \"vdda\" attached to more than one unconnected node: m3_1298406_n400#" pale
+box 590783 -401 590785 -399
+feedback add "Label \"vdda\" attached to more than one unconnected node: m3_590784_n400#" pale
+box 580805 -401 580807 -399
+feedback add "Label \"vdda\" attached to more than one unconnected node: m3_580806_n400#" pale
+box 1254583 -401 1254585 -399
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_1254584_n400#" pale
+box 1244605 -401 1244607 -399
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_1244606_n400#" pale
+box 536983 -401 536985 -399
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_536984_n400#" pale
+box 527005 -401 527007 -399
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_527006_n400#" pale
+box 1018941 953265 1018943 953267
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_1018942_953266#" pale
+box 1008961 953265 1008963 953267
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_1008962_953266#" pale
+box 301341 953265 301343 953267
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_301342_953266#" pale
+box 291361 953265 291363 953267
+feedback add "Label \"vssio\" attached to more than one unconnected node: m3_291362_953266#" pale
+box 926763 -401 926765 -399
+feedback add "Label \"vssd\" attached to more than one unconnected node: m3_926764_n400#" pale
+box 916883 -401 916885 -399
+feedback add "Label \"vssd\" attached to more than one unconnected node: m3_916884_n400#" pale
+box 209163 -401 209165 -399
+feedback add "Label \"vssd\" attached to more than one unconnected node: m3_209164_n400#" pale
+box 199283 -401 199285 -399
+feedback add "Label \"vssd\" attached to more than one unconnected node: m3_199284_n400#" pale
+box 764383 -401 764385 -399
+feedback add "Label \"vssa\" attached to more than one unconnected node: m3_764384_n400#" pale
+box 754405 -401 754407 -399
+feedback add "Label \"vssa\" attached to more than one unconnected node: m3_754406_n400#" pale
+box 46783 -401 46785 -399
+feedback add "Label \"vssa\" attached to more than one unconnected node: m3_46784_n400#" pale
+box 36805 -401 36807 -399
+feedback add "Label \"vssa\" attached to more than one unconnected node: m3_36806_n400#" pale
+box -401 25961 -399 25963
+feedback add "Label \"vccd\" attached to more than one unconnected node: m3_n400_25962#" pale
+box -401 36013 -399 36015
+feedback add "Label \"vccd\" attached to more than one unconnected node: m3_n400_36014#" pale
+box -401 68161 -399 68163
+feedback add "Label \"vddio\" attached to more than one unconnected node: m3_n400_68162#" pale
+box -401 78139 -399 78141
+feedback add "Label \"vddio\" attached to more than one unconnected node: m3_n400_78140#" pale
+box -401 827761 -399 827763
+feedback add "Label \"vddio\" attached to more than one unconnected node: m3_n400_827762#" pale
+box -401 837741 -399 837743
+feedback add "Label \"vddio\" attached to more than one unconnected node: m3_n400_837742#" pale
+box 1350865 373605 1350867 373607
+feedback add "Label \"vssa1\" attached to more than one unconnected node: m3_1350866_373606#" pale
+box 1350865 383583 1350867 383585
+feedback add "Label \"vssa1\" attached to more than one unconnected node: m3_1350866_383584#" pale
+box 1261141 953265 1261143 953267
+feedback add "Label \"vssa1\" attached to more than one unconnected node: m3_1261142_953266#" pale
+box 1251161 953265 1251163 953267
+feedback add "Label \"vssa1\" attached to more than one unconnected node: m3_1251162_953266#" pale
+box 543541 953265 543543 953267
+feedback add "Label \"vssa1\" attached to more than one unconnected node: m3_543542_953266#" pale
+box 533561 953265 533563 953267
+feedback add "Label \"vssa1\" attached to more than one unconnected node: m3_533562_953266#" pale
+box -401 398761 -399 398763
+feedback add "Label \"vssd2\" attached to more than one unconnected node: m3_n400_398762#" pale
+box -401 408813 -399 408815
+feedback add "Label \"vssd2\" attached to more than one unconnected node: m3_n400_408814#" pale
+box -401 875053 -399 875055
+feedback add "Label \"vssd2\" attached to more than one unconnected node: m3_n400_875054#" pale
+box 1350865 417721 1350867 417723
+feedback add "Label \"vssd1\" attached to more than one unconnected node: m3_1350866_417722#" pale
+box 1350865 427761 1350867 427763
+feedback add "Label \"vssd1\" attached to more than one unconnected node: m3_1350866_427762#" pale
+box 1350865 870609 1350867 870611
+feedback add "Label \"vssd1\" attached to more than one unconnected node: m3_1350866_870610#" pale
+box -401 440961 -399 440963
+feedback add "Label \"vdda2\" attached to more than one unconnected node: m3_n400_440962#" pale
+box -401 450939 -399 450941
+feedback add "Label \"vdda2\" attached to more than one unconnected node: m3_n400_450940#" pale
+box 1350865 461803 1350867 461805
+feedback add "Label \"vdda1\" attached to more than one unconnected node: m3_1350866_461804#" pale
+box 1350865 471783 1350867 471785
+feedback add "Label \"vdda1\" attached to more than one unconnected node: m3_1350866_471784#" pale
+box 1350865 776405 1350867 776407
+feedback add "Label \"vdda1\" attached to more than one unconnected node: m3_1350866_776406#" pale
+box 1350865 786383 1350867 786385
+feedback add "Label \"vdda1\" attached to more than one unconnected node: m3_1350866_786384#" pale
+box -401 785561 -399 785563
+feedback add "Label \"vssa2\" attached to more than one unconnected node: m3_n400_785562#" pale
+box -401 795541 -399 795543
+feedback add "Label \"vssa2\" attached to more than one unconnected node: m3_n400_795542#" pale
+box 1350865 422809 1350867 422811
+feedback add "Label \"vccd1\" attached to more than one unconnected node: m3_1350866_422810#" pale
+box 1350865 865521 1350867 865523
+feedback add "Label \"vccd1\" attached to more than one unconnected node: m3_1350866_865522#" pale
+box 1350865 875561 1350867 875563
+feedback add "Label \"vccd1\" attached to more than one unconnected node: m3_1350866_875562#" pale
+box -401 403861 -399 403863
+feedback add "Label \"vccd2\" attached to more than one unconnected node: m3_n400_403862#" pale
+box -401 869963 -399 869965
+feedback add "Label \"vccd2\" attached to more than one unconnected node: m3_n400_869964#" pale
+box -401 880013 -399 880015
+feedback add "Label \"vccd2\" attached to more than one unconnected node: m3_n400_880014#" pale

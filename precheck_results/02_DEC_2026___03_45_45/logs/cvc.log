@@ -1,0 +1,1364 @@
+CVC: Log output to /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvc.log
+CVC: Error output to /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvc.error.gz
+CVC: Debug output to /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvc.debug.gz
+CVC: Circuit Validation Check  Version 1.1.7
+CVC: Start: Wed Dec  2 03:59:50 2026
+
+Using the following parameters for CVC (Circuit Validation Check) from /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvcrc
+CVC_TOP = 'double_wide_openframe_project_wrapper'
+CVC_NETLIST = '/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/double_wide_openframe_project_wrapper.cdl.gz'
+CVC_MODE = 'double_wide_openframe_project_wrapper'
+CVC_MODEL_FILE = '/usr/local/lib/python3.9/site-packages/cf_precheck/be_checks/tech/sky130A/cvc.models'
+CVC_POWER_FILE = '/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvc.power.double_wide_openframe_project_wrapper'
+CVC_FUSE_FILE = ''
+CVC_REPORT_FILE = '/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvc.log'
+CVC_REPORT_TITLE = 'CVC double_wide_openframe_project_wrapper'
+CVC_CIRCUIT_ERROR_LIMIT = '100'
+CVC_SEARCH_LIMIT = '100'
+CVC_LEAK_LIMIT = '0.0002'
+CVC_SOI = 'false'
+CVC_SCRC = 'false'
+CVC_VTH_GATES = 'false'
+CVC_MIN_VTH_GATES = 'false'
+CVC_IGNORE_VTH_FLOATING = 'false'
+CVC_IGNORE_NO_LEAK_FLOATING = 'false'
+CVC_LEAK_OVERVOLTAGE = 'true'
+CVC_LOGIC_DIODES = 'false'
+CVC_ANALOG_GATES = 'true'
+CVC_BACKUP_RESULTS = 'false'
+CVC_MOS_DIODE_ERROR_THRESHOLD = '0'
+CVC_SHORT_ERROR_THRESHOLD = '0'
+CVC_BIAS_ERROR_THRESHOLD = '0'
+CVC_FORWARD_ERROR_THRESHOLD = '0'
+CVC_FLOATING_ERROR_THRESHOLD = '0'
+CVC_GATE_ERROR_THRESHOLD = '0'
+CVC_LEAK?_ERROR_THRESHOLD = '0'
+CVC_EXPECTED_ERROR_THRESHOLD = '0'
+CVC_OVERVOLTAGE_ERROR_THRESHOLD = '0'
+CVC_PARALLEL_CIRCUIT_PORT_LIMIT = '0'
+CVC_CELL_ERROR_LIMIT_FILE = ''
+CVC_CELL_CHECKSUM_FILE = ''
+CVC_LARGE_CIRCUIT_SIZE = '10000000'
+CVC_NET_CHECK_FILE = ''
+CVC_MODEL_CHECK_FILE = ''
+End of parameters
+
+CVC: Reading device model settings...
+CVC: Reading power settings...
+CVC: Parsing netlist /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/double_wide_openframe_project_wrapper.cdl.gz
+Cdl fixed data size 1401812
+Usage CDL: Time: 0  Memory: 39780  I/O: 16  Swap: 0
+CVC: Counting and linking...
+CVC: Assigning IDs ...
+Usage DB: Time: 0  Memory: 47312  I/O: 16  Swap: 0
+CVC: 76818(76818) instances, 1690(1690) nets, 112729(112729) devices.
+CVC: Setting models ...
+Setting model tolerances...
+CVC: Shorting switches...
+	Shorted 807 short
+	Shorted 0 sky130_fd_pr__res_generic_l1
+	Shorted 0 sky130_fd_pr__res_generic_m1
+	Shorted 0 sky130_fd_pr__res_generic_m2
+	Shorted 0 sky130_fd_pr__res_generic_m3
+	Shorted 0 sky130_fd_pr__res_generic_m4
+	Shorted 0 sky130_fd_pr__res_generic_m5
+Setting instance power...
+
+ModelList> filename /usr/local/lib/python3.9/site-packages/cf_precheck/be_checks/tech/sky130A/cvc.models
+ Model> sky130_fd_pr__cap_mim_m3_1         0 C->capacitor  Parameters>
+ Model> sky130_fd_pr__cap_mim_m3_2         0 C->capacitor  Parameters>
+ Model> sky130_fd_pr__cap_var         0 C->capacitor  Parameters>
+ Model> sky130_fd_pr__cap_var_hvt         0 C->capacitor  Parameters>
+ Model> sky130_fd_pr__cap_var_lvt         0 C->capacitor  Parameters>
+ Model> condiode           0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pd2nw_05v5         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pd2nw_05v5_hvt         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pd2nw_05v5_lvt         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pd2nw_11v0         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pw2nd_05v5         4 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pw2nd_05v5_lvt         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pw2nd_05v5_nvt         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__diode_pw2nd_11v0         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__model__parasitic__diode_ps2dn         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__model__parasitic__diode_ps2nw         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__model__parasitic__diode_pw2dn         0 D->diode      Parameters> Diodes> 1-2
+ Model> sky130_fd_pr__photodiode         0 D->diode      Parameters> Diodes> 1-2
+ Model> nfet_01v8          0 M->nmos       Parameters> Vth=0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 4-1 4-3
+ Model> pfet_01v8_hvt         0 M->pmos       Parameters> Vth=-0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_bs_flash__special_sonosfet_star         0 M->nmos       Parameters> Vth=0.2 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__esd_nfet_g5v0d10v5         0 M->nmos       Parameters> Vth=0.2 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__nfet_01v8     55902 M->nmos       Parameters> Vth=0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__nfet_01v8_lvt         0 M->nmos       Parameters> Vth=0.1 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__nfet_03v3_nvt         0 M->nmos       Parameters> Vth=0.2 Vds=3.3 Vgs=3.3 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__nfet_05v0_nvt         0 M->nmos       Parameters> Vth=0.2 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__nfet_g5v0d10v5         0 M->nmos       Parameters> Vth=0.2 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__nfet_g5v0d16v0         0 M->nmos       Parameters> Vth=0.2 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__pfet_01v8         0 M->pmos       Parameters> Vth=-0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__pfet_01v8_hvt     55958 M->pmos       Parameters> Vth=-0.3 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__pfet_01v8_lvt         0 M->pmos       Parameters> Vth=-0.1 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__pfet_01v8_mvt         0 M->pmos       Parameters> Vth=-0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__pfet_g5v0d10v5         0 M->pmos       Parameters> Vth=-0.2 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__pfet_g5v0d16v0         0 M->pmos       Parameters> Vth=-0.2 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__special_nfet_01v8        56 M->nmos       Parameters> Vth=0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__special_nfet_latch         0 M->nmos       Parameters> Vth=0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__special_nfet_pass         0 M->nmos       Parameters> Vth=0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 4-1 4-3
+ Model> sky130_fd_pr__special_pfet_01v8_hvt         0 M->pmos       Parameters> Vth=-0.3 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__special_pfet_latch         0 M->pmos       Parameters> Vth=-0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__special_pfet_pass         0 M->pmos       Parameters> Vth=-0.2 Vds=1.8 Vgs=1.8 R=L/W*7000 Diodes> 1-4 3-4
+ Model> sky130_fd_pr__npn_05v5         0 Q->bipolar    Parameters>
+ Model> sky130_fd_pr__npn_11v0         0 Q->bipolar    Parameters>
+ Model> sky130_fd_pr__npn_11v0_W1p00L1p00         0 Q->bipolar    Parameters>
+ Model> sky130_fd_pr__pnp_05v5         0 Q->bipolar    Parameters>
+ Model> sky130_fd_pr__pnp_05v5_W0p68L0p68         0 Q->bipolar    Parameters>
+ Model> sky130_fd_pr__pnp_05v5_W3p40L3p40         0 Q->bipolar    Parameters>
+ Model> short            807 R->switch_on  Parameters>
+ Model> sky130_fd_pr__res_generic_l1         0 R->switch_on  Parameters>
+ Model> sky130_fd_pr__res_generic_m1         0 R->switch_on  Parameters>
+ Model> sky130_fd_pr__res_generic_m2         0 R->switch_on  Parameters>
+ Model> sky130_fd_pr__res_generic_m3         0 R->switch_on  Parameters>
+ Model> sky130_fd_pr__res_generic_m4         0 R->switch_on  Parameters>
+ Model> sky130_fd_pr__res_generic_m5         0 R->switch_on  Parameters>
+ Model> sky130_fd_pr__res_generic_nd         0 R->resistor   Parameters> R=l/w*120
+ Model> sky130_fd_pr__res_generic_nd__hv         0 R->resistor   Parameters> R=l/w*114
+ Model> sky130_fd_pr__res_generic_pd         0 R->resistor   Parameters> R=l/w*197
+ Model> sky130_fd_pr__res_generic_pd__hv         0 R->resistor   Parameters> R=l/w*191
+ Model> sky130_fd_pr__res_generic_po         2 R->resistor   Parameters> R=l/w*48
+ Model> sky130_fd_pr__res_high_po         0 R->resistor   Parameters> R=l/w*300
+ Model> sky130_fd_pr__res_high_po_0p35         0 R->resistor   Parameters> R=l/0.35*300
+ Model> sky130_fd_pr__res_high_po_0p69         0 R->resistor   Parameters> R=l/0.69*300
+ Model> sky130_fd_pr__res_high_po_1p41         0 R->resistor   Parameters> R=l/1.41*300
+ Model> sky130_fd_pr__res_high_po_2p85         0 R->resistor   Parameters> R=l/2.85*300
+ Model> sky130_fd_pr__res_high_po_5p73         0 R->resistor   Parameters> R=l/5.73*300
+ Model> sky130_fd_pr__res_iso_pw         0 R->resistor   Parameters> R=l/w*4400
+ Model> sky130_fd_pr__res_xhigh_po         0 R->resistor   Parameters> R=l/w*2000
+ Model> sky130_fd_pr__res_xhigh_po_0p35         0 R->resistor   Parameters> R=l/0.35*2000
+ Model> sky130_fd_pr__res_xhigh_po_0p69         0 R->resistor   Parameters> R=l/0.69*2000
+ Model> sky130_fd_pr__res_xhigh_po_1p41         0 R->resistor   Parameters> R=l/1.41*2000
+ Model> sky130_fd_pr__res_xhigh_po_2p85         0 R->resistor   Parameters> R=l/2.85*2000
+ Model> sky130_fd_pr__res_xhigh_po_5p73         0 R->resistor   Parameters> R=l/5.73*2000
+ModelList> end
+
+Power List> filename /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvc.power.double_wide_openframe_project_wrapper
+ por_l input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ porb_h input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ porb_l input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ resetb_h input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ resetb_l input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ vccd1 power 1.8 -> 1.8 power
+ vdda1 power 3.3 -> 3.3 power
+ vssa1 power 0.0 -> 0.0 power
+ vssio power 0.0 -> 0.0 power
+ vccd2 power 1.8 -> 1.8 power
+ vddio power 3.3 -> 3.3 power
+ vssa2 power 0.0 -> 0.0 power
+ vdda2 power 3.3 -> 3.3 power
+ vdda power 3.3 -> 3.3 power
+ vssd1 power 0.0 -> 0.0 power
+ vssd2~>vssd1 power vssd1 -> 0.0 power family(vssd1;)
+ vccd power 1.8 -> 1.8 power
+ vssa power 0.0 -> 0.0 power
+ vssd power 0.0 -> 0.0 power
+gpio_in[*] input min@0.0 max@1.8
+ ->gpio_in[0] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[10] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[11] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[12] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[13] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[14] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[15] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[16] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[17] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[18] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[19] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[1] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[20] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[21] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[22] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[23] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[24] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[25] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[26] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[27] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[28] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[29] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[2] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[30] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[31] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[32] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[33] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[34] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[35] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[36] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[37] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[38] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[39] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[3] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[40] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[41] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[42] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[43] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[44] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[45] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[46] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[47] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[48] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[49] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[4] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[50] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[51] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[52] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[53] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[54] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[55] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[56] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[57] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[58] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[59] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[5] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[60] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[61] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[62] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[6] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[7] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[8] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+ ->gpio_in[9] input min@0.0 max@1.8 -> min@0.0 max@1.8 input
+gpio_in_h[*] input min@0.0 max@3.3
+ ->gpio_in_h[0] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[10] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[11] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[12] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[13] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[14] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[15] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[16] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[17] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[18] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[19] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[1] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[20] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[21] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[22] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[23] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[24] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[25] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[26] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[27] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[28] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[29] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[2] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[30] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[31] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[32] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[33] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[34] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[35] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[36] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[37] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[38] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[39] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[3] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[40] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[41] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[42] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[43] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[44] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[45] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[46] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[47] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[48] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[49] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[4] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[50] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[51] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[52] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[53] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[54] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[55] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[56] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[57] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[58] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[59] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[5] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[60] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[61] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[62] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[6] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[7] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[8] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+ ->gpio_in_h[9] input min@0.0 max@3.3 -> min@0.0 max@3.3 input
+gpio_loopback_one[*] input 1.8
+ ->gpio_loopback_one[0] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[10] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[11] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[12] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[13] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[14] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[15] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[16] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[17] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[18] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[19] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[1] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[20] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[21] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[22] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[23] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[24] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[25] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[26] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[27] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[28] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[29] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[2] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[30] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[31] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[32] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[33] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[34] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[35] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[36] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[37] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[38] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[39] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[3] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[40] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[41] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[42] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[43] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[44] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[45] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[46] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[47] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[48] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[49] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[4] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[50] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[51] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[52] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[53] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[54] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[55] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[56] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[57] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[58] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[59] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[5] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[60] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[61] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[62] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[6] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[7] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[8] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+ ->gpio_loopback_one[9] input 1.8 -> min@1.8 sim@1.8 max@1.8 input
+gpio_loopback_zero[*] input 0.0
+ ->gpio_loopback_zero[0] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[10] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[11] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[12] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[13] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[14] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[15] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[16] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[17] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[18] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[19] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[1] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[20] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[21] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[22] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[23] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[24] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[25] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[26] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[27] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[28] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[29] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[2] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[30] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[31] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[32] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[33] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[34] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[35] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[36] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[37] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[38] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[39] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[3] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[40] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[41] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[42] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[43] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[44] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[45] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[46] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[47] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[48] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[49] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[4] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[50] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[51] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[52] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[53] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[54] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[55] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[56] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[57] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[58] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[59] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[5] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[60] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[61] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[62] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[6] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[7] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[8] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+ ->gpio_loopback_zero[9] input 0.0 -> min@0.0 sim@0.0 max@0.0 input
+> expected values
+gpio_analog_en[*] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[0] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[10] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[11] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[12] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[13] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[14] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[15] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[16] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[17] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[18] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[19] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[1] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[20] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[21] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[22] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[23] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[24] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[25] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[26] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[27] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[28] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[29] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[2] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[30] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[31] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[32] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[33] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[34] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[35] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[36] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[37] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[38] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[39] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[3] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[40] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[41] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[42] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[43] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[44] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[45] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[46] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[47] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[48] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[49] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[4] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[50] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[51] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[52] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[53] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[54] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[55] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[56] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[57] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[58] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[59] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[5] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[60] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[61] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[62] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[6] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[7] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[8] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_en[9] expectMin@0.0 expectMax@1.8
+gpio_analog_pol[*] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[0] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[10] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[11] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[12] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[13] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[14] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[15] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[16] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[17] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[18] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[19] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[1] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[20] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[21] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[22] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[23] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[24] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[25] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[26] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[27] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[28] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[29] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[2] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[30] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[31] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[32] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[33] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[34] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[35] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[36] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[37] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[38] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[39] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[3] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[40] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[41] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[42] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[43] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[44] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[45] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[46] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[47] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[48] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[49] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[4] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[50] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[51] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[52] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[53] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[54] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[55] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[56] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[57] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[58] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[59] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[5] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[60] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[61] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[62] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[6] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[7] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[8] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_pol[9] expectMin@0.0 expectMax@1.8
+gpio_analog_sel[*] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[0] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[10] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[11] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[12] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[13] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[14] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[15] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[16] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[17] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[18] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[19] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[1] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[20] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[21] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[22] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[23] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[24] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[25] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[26] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[27] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[28] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[29] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[2] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[30] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[31] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[32] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[33] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[34] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[35] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[36] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[37] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[38] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[39] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[3] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[40] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[41] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[42] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[43] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[44] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[45] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[46] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[47] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[48] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[49] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[4] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[50] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[51] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[52] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[53] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[54] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[55] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[56] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[57] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[58] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[59] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[5] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[60] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[61] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[62] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[6] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[7] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[8] expectMin@0.0 expectMax@1.8
+ ->gpio_analog_sel[9] expectMin@0.0 expectMax@1.8
+gpio_dm0[*] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[0] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[10] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[11] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[12] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[13] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[14] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[15] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[16] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[17] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[18] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[19] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[1] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[20] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[21] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[22] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[23] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[24] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[25] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[26] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[27] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[28] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[29] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[2] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[30] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[31] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[32] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[33] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[34] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[35] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[36] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[37] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[38] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[39] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[3] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[40] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[41] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[42] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[43] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[44] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[45] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[46] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[47] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[48] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[49] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[4] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[50] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[51] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[52] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[53] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[54] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[55] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[56] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[57] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[58] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[59] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[5] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[60] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[61] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[62] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[6] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[7] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[8] expectMin@0.0 expectMax@1.8
+ ->gpio_dm0[9] expectMin@0.0 expectMax@1.8
+gpio_dm1[*] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[0] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[10] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[11] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[12] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[13] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[14] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[15] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[16] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[17] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[18] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[19] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[1] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[20] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[21] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[22] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[23] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[24] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[25] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[26] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[27] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[28] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[29] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[2] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[30] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[31] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[32] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[33] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[34] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[35] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[36] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[37] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[38] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[39] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[3] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[40] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[41] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[42] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[43] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[44] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[45] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[46] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[47] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[48] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[49] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[4] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[50] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[51] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[52] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[53] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[54] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[55] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[56] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[57] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[58] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[59] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[5] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[60] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[61] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[62] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[6] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[7] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[8] expectMin@0.0 expectMax@1.8
+ ->gpio_dm1[9] expectMin@0.0 expectMax@1.8
+gpio_dm2[*] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[0] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[10] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[11] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[12] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[13] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[14] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[15] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[16] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[17] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[18] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[19] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[1] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[20] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[21] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[22] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[23] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[24] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[25] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[26] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[27] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[28] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[29] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[2] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[30] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[31] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[32] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[33] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[34] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[35] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[36] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[37] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[38] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[39] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[3] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[40] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[41] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[42] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[43] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[44] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[45] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[46] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[47] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[48] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[49] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[4] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[50] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[51] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[52] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[53] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[54] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[55] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[56] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[57] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[58] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[59] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[5] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[60] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[61] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[62] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[6] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[7] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[8] expectMin@0.0 expectMax@1.8
+ ->gpio_dm2[9] expectMin@0.0 expectMax@1.8
+gpio_holdover[*] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[0] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[10] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[11] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[12] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[13] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[14] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[15] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[16] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[17] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[18] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[19] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[1] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[20] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[21] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[22] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[23] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[24] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[25] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[26] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[27] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[28] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[29] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[2] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[30] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[31] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[32] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[33] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[34] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[35] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[36] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[37] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[38] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[39] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[3] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[40] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[41] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[42] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[43] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[44] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[45] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[46] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[47] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[48] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[49] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[4] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[50] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[51] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[52] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[53] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[54] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[55] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[56] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[57] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[58] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[59] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[5] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[60] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[61] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[62] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[6] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[7] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[8] expectMin@0.0 expectMax@1.8
+ ->gpio_holdover[9] expectMin@0.0 expectMax@1.8
+gpio_ib_mode_sel[*] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[0] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[10] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[11] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[12] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[13] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[14] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[15] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[16] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[17] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[18] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[19] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[1] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[20] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[21] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[22] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[23] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[24] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[25] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[26] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[27] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[28] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[29] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[2] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[30] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[31] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[32] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[33] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[34] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[35] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[36] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[37] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[38] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[39] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[3] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[40] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[41] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[42] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[43] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[44] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[45] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[46] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[47] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[48] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[49] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[4] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[50] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[51] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[52] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[53] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[54] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[55] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[56] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[57] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[58] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[59] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[5] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[60] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[61] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[62] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[6] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[7] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[8] expectMin@0.0 expectMax@1.8
+ ->gpio_ib_mode_sel[9] expectMin@0.0 expectMax@1.8
+gpio_inp_dis[*] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[0] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[10] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[11] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[12] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[13] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[14] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[15] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[16] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[17] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[18] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[19] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[1] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[20] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[21] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[22] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[23] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[24] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[25] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[26] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[27] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[28] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[29] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[2] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[30] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[31] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[32] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[33] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[34] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[35] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[36] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[37] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[38] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[39] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[3] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[40] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[41] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[42] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[43] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[44] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[45] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[46] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[47] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[48] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[49] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[4] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[50] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[51] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[52] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[53] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[54] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[55] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[56] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[57] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[58] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[59] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[5] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[60] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[61] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[62] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[6] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[7] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[8] expectMin@0.0 expectMax@1.8
+ ->gpio_inp_dis[9] expectMin@0.0 expectMax@1.8
+gpio_oeb[*] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[0] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[10] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[11] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[12] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[13] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[14] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[15] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[16] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[17] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[18] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[19] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[1] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[20] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[21] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[22] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[23] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[24] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[25] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[26] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[27] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[28] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[29] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[2] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[30] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[31] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[32] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[33] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[34] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[35] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[36] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[37] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[38] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[39] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[3] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[40] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[41] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[42] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[43] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[44] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[45] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[46] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[47] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[48] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[49] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[4] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[50] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[51] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[52] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[53] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[54] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[55] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[56] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[57] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[58] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[59] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[5] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[60] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[61] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[62] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[6] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[7] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[8] expectMin@0.0 expectMax@1.8
+ ->gpio_oeb[9] expectMin@0.0 expectMax@1.8
+gpio_out[*] expectMin@0.0 expectMax@1.8
+ ->gpio_out[0] expectMin@0.0 expectMax@1.8
+ ->gpio_out[10] expectMin@0.0 expectMax@1.8
+ ->gpio_out[11] expectMin@0.0 expectMax@1.8
+ ->gpio_out[12] expectMin@0.0 expectMax@1.8
+ ->gpio_out[13] expectMin@0.0 expectMax@1.8
+ ->gpio_out[14] expectMin@0.0 expectMax@1.8
+ ->gpio_out[15] expectMin@0.0 expectMax@1.8
+ ->gpio_out[16] expectMin@0.0 expectMax@1.8
+ ->gpio_out[17] expectMin@0.0 expectMax@1.8
+ ->gpio_out[18] expectMin@0.0 expectMax@1.8
+ ->gpio_out[19] expectMin@0.0 expectMax@1.8
+ ->gpio_out[1] expectMin@0.0 expectMax@1.8
+ ->gpio_out[20] expectMin@0.0 expectMax@1.8
+ ->gpio_out[21] expectMin@0.0 expectMax@1.8
+ ->gpio_out[22] expectMin@0.0 expectMax@1.8
+ ->gpio_out[23] expectMin@0.0 expectMax@1.8
+ ->gpio_out[24] expectMin@0.0 expectMax@1.8
+ ->gpio_out[25] expectMin@0.0 expectMax@1.8
+ ->gpio_out[26] expectMin@0.0 expectMax@1.8
+ ->gpio_out[27] expectMin@0.0 expectMax@1.8
+ ->gpio_out[28] expectMin@0.0 expectMax@1.8
+ ->gpio_out[29] expectMin@0.0 expectMax@1.8
+ ->gpio_out[2] expectMin@0.0 expectMax@1.8
+ ->gpio_out[30] expectMin@0.0 expectMax@1.8
+ ->gpio_out[31] expectMin@0.0 expectMax@1.8
+ ->gpio_out[32] expectMin@0.0 expectMax@1.8
+ ->gpio_out[33] expectMin@0.0 expectMax@1.8
+ ->gpio_out[34] expectMin@0.0 expectMax@1.8
+ ->gpio_out[35] expectMin@0.0 expectMax@1.8
+ ->gpio_out[36] expectMin@0.0 expectMax@1.8
+ ->gpio_out[37] expectMin@0.0 expectMax@1.8
+ ->gpio_out[38] expectMin@0.0 expectMax@1.8
+ ->gpio_out[39] expectMin@0.0 expectMax@1.8
+ ->gpio_out[3] expectMin@0.0 expectMax@1.8
+ ->gpio_out[40] expectMin@0.0 expectMax@1.8
+ ->gpio_out[41] expectMin@0.0 expectMax@1.8
+ ->gpio_out[42] expectMin@0.0 expectMax@1.8
+ ->gpio_out[43] expectMin@0.0 expectMax@1.8
+ ->gpio_out[44] expectMin@0.0 expectMax@1.8
+ ->gpio_out[45] expectMin@0.0 expectMax@1.8
+ ->gpio_out[46] expectMin@0.0 expectMax@1.8
+ ->gpio_out[47] expectMin@0.0 expectMax@1.8
+ ->gpio_out[48] expectMin@0.0 expectMax@1.8
+ ->gpio_out[49] expectMin@0.0 expectMax@1.8
+ ->gpio_out[4] expectMin@0.0 expectMax@1.8
+ ->gpio_out[50] expectMin@0.0 expectMax@1.8
+ ->gpio_out[51] expectMin@0.0 expectMax@1.8
+ ->gpio_out[52] expectMin@0.0 expectMax@1.8
+ ->gpio_out[53] expectMin@0.0 expectMax@1.8
+ ->gpio_out[54] expectMin@0.0 expectMax@1.8
+ ->gpio_out[55] expectMin@0.0 expectMax@1.8
+ ->gpio_out[56] expectMin@0.0 expectMax@1.8
+ ->gpio_out[57] expectMin@0.0 expectMax@1.8
+ ->gpio_out[58] expectMin@0.0 expectMax@1.8
+ ->gpio_out[59] expectMin@0.0 expectMax@1.8
+ ->gpio_out[5] expectMin@0.0 expectMax@1.8
+ ->gpio_out[60] expectMin@0.0 expectMax@1.8
+ ->gpio_out[61] expectMin@0.0 expectMax@1.8
+ ->gpio_out[62] expectMin@0.0 expectMax@1.8
+ ->gpio_out[6] expectMin@0.0 expectMax@1.8
+ ->gpio_out[7] expectMin@0.0 expectMax@1.8
+ ->gpio_out[8] expectMin@0.0 expectMax@1.8
+ ->gpio_out[9] expectMin@0.0 expectMax@1.8
+gpio_slow_sel[*] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[0] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[10] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[11] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[12] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[13] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[14] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[15] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[16] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[17] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[18] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[19] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[1] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[20] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[21] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[22] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[23] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[24] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[25] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[26] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[27] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[28] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[29] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[2] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[30] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[31] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[32] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[33] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[34] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[35] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[36] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[37] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[38] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[39] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[3] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[40] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[41] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[42] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[43] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[44] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[45] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[46] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[47] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[48] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[49] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[4] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[50] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[51] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[52] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[53] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[54] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[55] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[56] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[57] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[58] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[59] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[5] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[60] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[61] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[62] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[6] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[7] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[8] expectMin@0.0 expectMax@1.8
+ ->gpio_slow_sel[9] expectMin@0.0 expectMax@1.8
+gpio_vtrip_sel[*] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[0] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[10] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[11] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[12] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[13] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[14] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[15] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[16] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[17] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[18] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[19] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[1] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[20] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[21] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[22] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[23] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[24] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[25] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[26] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[27] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[28] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[29] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[2] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[30] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[31] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[32] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[33] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[34] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[35] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[36] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[37] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[38] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[39] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[3] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[40] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[41] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[42] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[43] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[44] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[45] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[46] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[47] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[48] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[49] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[4] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[50] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[51] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[52] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[53] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[54] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[55] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[56] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[57] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[58] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[59] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[5] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[60] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[61] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[62] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[6] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[7] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[8] expectMin@0.0 expectMax@1.8
+ ->gpio_vtrip_sel[9] expectMin@0.0 expectMax@1.8
+> macros
+ #define analog_io
+ #define analog_noesd_io
+Power List> end
+
+CVC: Linking devices...
+Usage EQUIV: Time: 0  Memory: 53564  I/O: 152  Swap: 0
+Power nets 1113
+Hash dump:parameter->resistance map
+Contains 97 buckets, 180 elements
+Element count 0, 9
+Element count 1, 31
+Element count 2, 37
+Element count 3, 11
+Element count 4, 4
+Element count 5, 4
+Element count 6, 1
+Unused hash: 0.09, average depth 2.66
+Hash dump:text->circuit map
+Contains 37 buckets, 40 elements
+Element count 0, 11
+Element count 1, 15
+Element count 2, 8
+Element count 3, 3
+Unused hash: 0.30, average depth 1.85
+Hash dump:string->text map
+Contains 53201 buckets, 79500 elements
+Element count 0, 11931
+Element count 1, 17844
+Element count 2, 13350
+Element count 3, 6624
+Element count 4, 2482
+Element count 5, 730
+Element count 6, 185
+Element count 7, 46
+Element count 8, 7
+Element count 9, 2
+Unused hash: 0.22, average depth 2.49
+CVC: Shorting non conducting resistors...
+CVC: Calculating resistor voltages...
+Usage RES: Time: 0  Memory: 53564  I/O: 152  Swap: 0
+Power nets 1113
+CVC: Calculating min/max voltages...
+Processing trivial nets found 212 trivial nets
+CVC: Ignoring invalid calculations...
+CVC:   Removed 0 calculations
+Copying master nets
+CVC: Ignoring non-conducting devices...
+CVC:   Ignored 0 devices
+Usage MIN/MAX1: Time: 0  Memory: 53564  I/O: 152  Swap: 0
+Power nets 1225
+! Checking forward bias diode errors: 
+
+! Checking nmos source/drain vs bias errors: 
+
+! Checking nmos gate vs source errors: 
+
+! Checking pmos source/drain vs bias errors: 
+
+! Checking pmos gate vs source errors: 
+
+Usage ERROR: Time: 0  Memory: 53564  I/O: 152  Swap: 0
+CVC: Propagating Simulation voltages 1...
+Usage SIM1: Time: 0  Memory: 54152  I/O: 152  Swap: 0
+Power nets 1225
+CVC: Propagating Simulation voltages 3...
+Usage SIM2: Time: 0  Memory: 54152  I/O: 152  Swap: 0
+Power nets 1225
+Added 0 latch voltages
+CVC: Calculating min/max voltages...
+Processing trivial nets found 212 trivial nets
+CVC: Ignoring invalid calculations...
+CVC:   Removed 0 calculations
+Copying master nets
+CVC: Ignoring non-conducting devices...
+CVC:   Ignored 0 devices
+Usage MIN/MAX2: Time: 0  Memory: 54152  I/O: 152  Swap: 0
+Power nets 1337
+! Checking overvoltage errors
+
+! Checking nmos possible leak errors: 
+
+! Checking pmos possible leak errors: 
+
+! Checking mos floating input errors:
+
+! Checking expected values:
+
+CVC: Error Counts
+CVC: Fuse Problems:         0
+CVC: Min Voltage Conflicts: 0
+CVC: Max Voltage Conflicts: 0
+CVC: Leaks:                 0
+CVC: LDD drain->source:     0
+CVC: HI-Z Inputs:           0
+CVC: Forward Bias Diodes:   0
+CVC: NMOS Source vs Bulk:   0
+CVC: NMOS Gate vs Source:   0
+CVC: NMOS Possible Leaks:   0
+CVC: PMOS Source vs Bulk:   0
+CVC: PMOS Gate vs Source:   0
+CVC: PMOS Possible Leaks:   0
+CVC: Overvoltage-VBG:       0
+CVC: Overvoltage-VBS:       0
+CVC: Overvoltage-VDS:       0
+CVC: Overvoltage-VGS:       0
+CVC: Model errors:          0
+CVC: Unexpected voltage :   0
+CVC: Total:                 0
+Usage Total: Time: 0  Memory: 54472  I/O: 192  Swap: 0
+Virtual net update/access 8435/5441147
+CVC: Log output to /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/tmp/cvc.log
+CVC: End: Wed Dec  2 03:59:51 2026
+
+Runtime: 0:00:01 (hh:mm:ss)

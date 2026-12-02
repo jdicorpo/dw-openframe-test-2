@@ -1,0 +1,53 @@
+2026-12-02 03:45:45 [INFO] Extracting compressed files in: /tmp/tmpygfy8r7p/repo
+2026-12-02 03:45:45 [INFO] make uncompress produced 2 gds/*.gds file(s): double_wide_openframe_project_wrapper.gds, user_proj_counter.gds (make exit 0)
+2026-12-02 03:45:46 [INFO] Removed expanded archive gds/double_wide_openframe_project_wrapper.gds.gz (kept gds/double_wide_openframe_project_wrapper.gds)
+2026-12-02 03:45:46 [INFO] Project type: double_wide
+2026-12-02 03:45:46 [INFO] GDS hash (double_wide_openframe_project_wrapper): 55ade2bc7e1690437724609a574f59bdad028559
+2026-12-02 03:45:46 [INFO] Tools: KLayout v0.29.12 | Magic v8.3.471
+2026-12-02 03:45:46 [INFO] PDK: SKY130A unknown
+2026-12-02 03:45:46 [INFO] Running 13 checks: [topcell_check, xor, klayout_feol, klayout_beol, klayout_offgrid, klayout_met_min_ca_density, klayout_pin_label_purposes_overlapping_drawing, klayout_zeroarea, spike_check, illegal_cellname_check, openram_sram_check, lvs, oeb]
+2026-12-02 03:45:47 [INFO] Single top cell 'double_wide_openframe_project_wrapper' found
+2026-12-02 03:45:58 [INFO] Total XOR differences: 0
+2026-12-02 03:45:58 [INFO] Running: klayout -b -r /usr/local/lib/python3.9/site-packages/cf_precheck/drc_scripts/sky130A_mr.drc -rd input=/tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds -rd topcell=double_wide_openframe_project_wrapper -rd report=/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/reports/klayout_feol_check.xml -rd thr=4 -rd feol=true
+2026-12-02 03:46:40 [INFO] No DRC violations found
+2026-12-02 03:46:40 [INFO] Running: klayout -b -r /usr/local/lib/python3.9/site-packages/cf_precheck/drc_scripts/sky130A_mr.drc -rd input=/tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds -rd topcell=double_wide_openframe_project_wrapper -rd report=/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/reports/klayout_beol_check.xml -rd thr=4 -rd beol=true
+2026-12-02 03:48:51 [INFO] No DRC violations found
+2026-12-02 03:48:51 [INFO] Running: klayout -b -r /usr/local/lib/python3.9/site-packages/cf_precheck/drc_scripts/sky130A_mr.drc -rd input=/tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds -rd topcell=double_wide_openframe_project_wrapper -rd report=/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/reports/klayout_offgrid_check.xml -rd thr=4 -rd offgrid=true
+2026-12-02 03:49:22 [INFO] No DRC violations found
+2026-12-02 03:49:22 [INFO] Running: klayout -b -r /usr/local/lib/python3.9/site-packages/cf_precheck/drc_scripts/met_min_ca_density.lydrc -rd input=/tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds -rd topcell=double_wide_openframe_project_wrapper -rd report=/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/reports/klayout_met_min_ca_density_check.xml -rd thr=4
+2026-12-02 03:49:31 [INFO] No DRC violations found
+2026-12-02 03:49:31 [INFO] Running: klayout -b -r /usr/local/lib/python3.9/site-packages/cf_precheck/drc_scripts/pin_label_purposes_overlapping_drawing.rb.drc -rd input=/tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds -rd topcell=double_wide_openframe_project_wrapper -rd report=/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/reports/klayout_pin_label_purposes_overlapping_drawing_check.xml -rd thr=4 -rd top_cell_name=double_wide_openframe_project_wrapper
+2026-12-02 03:49:38 [INFO] No DRC violations found
+2026-12-02 03:49:38 [INFO] Running: klayout -b -r /usr/local/lib/python3.9/site-packages/cf_precheck/drc_scripts/zeroarea.rb.drc -rd input=/tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds -rd topcell=double_wide_openframe_project_wrapper -rd report=/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/reports/klayout_zeroarea_check.xml -rd thr=4 -rd cleaned_output=/tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/double_wide_openframe_project_wrapper_no_zero_areas.gds
+2026-12-02 03:49:43 [INFO] No DRC violations found
+2026-12-02 03:49:43 [INFO] Running: bash /usr/local/lib/python3.9/site-packages/cf_precheck/drc_scripts/gdsArea0 -V -m /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/outputs/reports/spike_check.xml /tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds
+2026-12-02 03:49:50 [INFO] No spikes found
+2026-12-02 03:49:51 [INFO] No OpenRAM SRAM cells found
+2026-12-02 03:49:51 [INFO] Loading LVS environment from /tmp/tmpygfy8r7p/repo/lvs/double_wide_openframe_project_wrapper/lvs_config.json
+2026-12-02 03:49:51 [INFO] Loading LVS environment from /usr/local/lib/python3.9/site-packages/cf_precheck/be_checks/tech/sky130A/lvs_config.base.json
+2026-12-02 03:49:51 [INFO] EXTRACT_FLATGLOB: *sky130_fd_pr__*[A-Z]* 
+2026-12-02 03:49:51 [INFO] EXTRACT_ABSTRACT: *__fill_* *__fakediode_* *__tapvpwrvgnd_* 
+2026-12-02 03:49:51 [INFO] EXTRACT_CREATE_SUBCUT: 
+2026-12-02 03:49:51 [INFO] LVS_FLATTEN: *dw_vccd1_connection* *dw_vssd1_connection*
+2026-12-02 03:49:51 [INFO] LVS_NOFLATTEN: 
+2026-12-02 03:49:51 [INFO] LVS_IGNORE: 
+2026-12-02 03:49:51 [INFO] LVS_SPICE_FILES: /opt/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/*.spice 
+2026-12-02 03:49:51 [INFO] LVS_VERILOG_FILES: /tmp/tmpygfy8r7p/repo/verilog/gl/dw_vccd1_connection.v /tmp/tmpygfy8r7p/repo/verilog/gl/dw_vssd1_connection.v /tmp/tmpygfy8r7p/repo/verilog/gl/user_proj_counter.v /tmp/tmpygfy8r7p/repo/verilog/gl/double_wide_openframe_project_wrapper.v
+2026-12-02 03:49:51 [INFO] LAYOUT_FILE: /tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds
+2026-12-02 03:49:51 [INFO] Running: run_be_checks --nooeb
+2026-12-02 03:49:51 [INFO] LVS output directory: /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45
+2026-12-02 03:59:51 [ERROR] LVS FAILED (stat=1), see /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/logs/LVS_check.log
+2026-12-02 03:59:51 [INFO] Loading LVS environment from /tmp/tmpygfy8r7p/repo/lvs/double_wide_openframe_project_wrapper/lvs_config.json
+2026-12-02 03:59:51 [INFO] Loading LVS environment from /usr/local/lib/python3.9/site-packages/cf_precheck/be_checks/tech/sky130A/lvs_config.base.json
+2026-12-02 03:59:51 [INFO] EXTRACT_FLATGLOB: *sky130_fd_pr__*[A-Z]* 
+2026-12-02 03:59:51 [INFO] EXTRACT_ABSTRACT: *__fill_* *__fakediode_* *__tapvpwrvgnd_* 
+2026-12-02 03:59:51 [INFO] EXTRACT_CREATE_SUBCUT: 
+2026-12-02 03:59:51 [INFO] LVS_FLATTEN: *dw_vccd1_connection* *dw_vssd1_connection*
+2026-12-02 03:59:51 [INFO] LVS_NOFLATTEN: 
+2026-12-02 03:59:51 [INFO] LVS_IGNORE: 
+2026-12-02 03:59:51 [INFO] LVS_SPICE_FILES: /opt/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/*.spice 
+2026-12-02 03:59:51 [INFO] LVS_VERILOG_FILES: /tmp/tmpygfy8r7p/repo/verilog/gl/dw_vccd1_connection.v /tmp/tmpygfy8r7p/repo/verilog/gl/dw_vssd1_connection.v /tmp/tmpygfy8r7p/repo/verilog/gl/user_proj_counter.v /tmp/tmpygfy8r7p/repo/verilog/gl/double_wide_openframe_project_wrapper.v
+2026-12-02 03:59:51 [INFO] LAYOUT_FILE: /tmp/tmpygfy8r7p/repo/gds/double_wide_openframe_project_wrapper.gds
+2026-12-02 03:59:51 [INFO] Running: run_oeb_check --noextract
+2026-12-02 03:59:51 [INFO] OEB output directory: /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45
+2026-12-02 03:59:52 [WARNING] ERC check failed (stat=4), see /tmp/tmpygfy8r7p/repo/precheck_results/02_DEC_2026___03_45_45/logs/OEB_check.log
