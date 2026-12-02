@@ -1,0 +1,2 @@
+2026-12-02 03:09:54 [INFO] Extracting compressed files in: /tmp/tmpqkdpikv5/repo
+2026-12-02 03:09:55 [INFO] make uncompress produced 2 gds/*.gds file(s): double_wide_openframe_project_wrapper.gds, user_proj_counter.gds (make exit 0)
